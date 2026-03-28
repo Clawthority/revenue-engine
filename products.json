@@ -1,0 +1,163 @@
+[
+  {
+    "id": "scam-academy",
+    "name": "Scam Academy",
+    "status": "beta",
+    "price": 10,
+    "priceModel": "freemium",
+    "description": "Learn to recognize scams by practicing on realistic simulations",
+    "paymentLinks": {},
+    "github": "https://github.com/Clawthority/scam-academy",
+    "users": 0,
+    "payingUsers": 0,
+    "betaCriteria": {
+      "deployed": false,
+      "testedByUsers": false,
+      "userFeedback": false,
+      "retentionProven": false,
+      "paymentEnabled": false
+    },
+    "notes": "Needs: bot token, 10 test users, feedback, retention proof",
+    "createdAt": "2026-03-28T18:16:39.680Z"
+  },
+  {
+    "id": "scam-shield",
+    "name": "Scam Shield",
+    "status": "beta",
+    "price": 5,
+    "priceModel": "freemium",
+    "description": "Multi-surface scam detection engine",
+    "paymentLinks": {},
+    "github": "https://github.com/Clawthority/scam-shield",
+    "users": 0,
+    "payingUsers": 0,
+    "betaCriteria": {
+      "deployed": false,
+      "testedByUsers": false,
+      "userFeedback": false,
+      "accuracyProven": false,
+      "paymentEnabled": false
+    },
+    "notes": "Needs: bot token, test users, accuracy validation",
+    "createdAt": "2026-03-28T18:16:39.726Z"
+  },
+  {
+    "id": "mindfulbot",
+    "name": "MindfulBot",
+    "status": "beta",
+    "price": 5,
+    "priceModel": "freemium",
+    "description": "Screen addiction replacement system",
+    "paymentLinks": {},
+    "github": "https://github.com/Clawthority/mindful-bot",
+    "users": 0,
+    "payingUsers": 0,
+    "betaCriteria": {
+      "deployed": false,
+      "testedByUsers": false,
+      "userFeedback": false,
+      "retentionProven": false,
+      "paymentEnabled": false
+    },
+    "notes": "Needs: bot token, 10 test users, 7-day retention data",
+    "createdAt": "2026-03-28T18:16:39.763Z"
+  },
+  {
+    "id": "influencer-match",
+    "name": "Influencer Match",
+    "status": "development",
+    "price": null,
+    "priceModel": "marketplace",
+    "description": "Connect micro-influencers with affiliate offers",
+    "paymentLinks": {},
+    "github": "https://github.com/Clawthority/influencer-match",
+    "users": 0,
+    "payingUsers": 0,
+    "betaCriteria": {
+      "matchingEngineProven": false,
+      "firstInfluencerOnboarded": false,
+      "firstBrandInterested": false,
+      "revenueModelValidated": false,
+      "paymentEnabled": false
+    },
+    "notes": "Needs: matching validation, first influencer, first brand",
+    "createdAt": "2026-03-28T18:16:39.803Z"
+  },
+  {
+    "id": "gov-contracts-scanner",
+    "name": "Gov Contracts Scanner",
+    "status": "development",
+    "price": 100,
+    "priceModel": "subscription",
+    "description": "Government contract intelligence for US and Canada",
+    "paymentLinks": {},
+    "github": "https://github.com/Clawthority/gov-contracts-scanner",
+    "users": 0,
+    "payingUsers": 0,
+    "betaCriteria": {
+      "scannerReliable": false,
+      "firstCustomerInterested": false,
+      "registeredOnPlatform": false,
+      "paymentEnabled": false
+    },
+    "notes": "Needs: reliability proof, first interested customer",
+    "createdAt": "2026-03-28T18:16:39.844Z"
+  },
+  {
+    "id": "airdrop-tracker",
+    "name": "Airdrop Tracker",
+    "status": "active_personal",
+    "price": 10,
+    "priceModel": "freemium",
+    "description": "Multi-chain airdrop monitoring system",
+    "paymentLinks": {},
+    "github": "https://github.com/Clawthority/airdrop-tracker",
+    "users": 1,
+    "payingUsers": 0,
+    "betaCriteria": {
+      "workingForAnthony": true,
+      "externalUsers": false,
+      "paymentEnabled": false
+    },
+    "notes": "Personal use. Commercialize when proven useful.",
+    "createdAt": "2026-03-28T18:16:39.886Z"
+  },
+  {
+    "id": "crypto-alpha-feed",
+    "name": "Crypto Alpha Feed",
+    "status": "development",
+    "price": 10,
+    "priceModel": "subscription",
+    "description": "Automated crypto intelligence aggregator",
+    "paymentLinks": {},
+    "github": "https://github.com/Clawthority/crypto-alpha-feed",
+    "users": 0,
+    "payingUsers": 0,
+    "betaCriteria": {
+      "feedWorking": false,
+      "contentQualityProven": false,
+      "paymentEnabled": false
+    },
+    "notes": "Needs: working feed, quality content proof",
+    "createdAt": "2026-03-28T18:16:39.928Z"
+  },
+  {
+    "id": "defi-money-engine",
+    "name": "DeFi Money Engine",
+    "status": "development",
+    "price": 10,
+    "priceModel": "subscription",
+    "description": "DeFi yield and airdrop opportunity scanner",
+    "paymentLinks": {},
+    "github": "https://github.com/Clawthority/defi-money-engine",
+    "users": 0,
+    "payingUsers": 0,
+    "betaCriteria": {
+      "scannerWorking": false,
+      "opportunitiesFound": false,
+      "paymentEnabled": false
+    },
+    "notes": "Needs: working scanner, proven value",
+    "createdAt": "2026-03-28T18:16:39.974Z"
+  }
+]
